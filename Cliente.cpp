@@ -60,5 +60,14 @@ class Cliente : Persona{
 		cout<<"Direccion:"<<direccion<<endl;
 		cout<<"Telefono:"<<telefono<<endl;
 		cout<<"Fecha Nacimiento:"<<fecha_nacimiento<<endl;
+		
+		void crear(){
+			cout<<"Se agrego al cliente "<<endl;
+		}
+			void actualizar () {
+				cout<<"Se actualizo el cliente "<<endl;		}
+			
+			void borrar () {
+				cout<<"Se eliminó al cliente "<<endl;		}
 	}
 };
