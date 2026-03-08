@@ -66,5 +66,8 @@ class Cliente : Persona{
 		}
 			void actualizar () {
 				cout<<"Se actualizo el cliente "<<endl;		}
+			
+			void borrar () {
+				cout<<"Se eliminó al cliente "<<endl;		}
 	}
 };
